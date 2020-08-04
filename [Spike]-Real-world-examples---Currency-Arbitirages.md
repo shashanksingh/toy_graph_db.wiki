@@ -18,4 +18,15 @@ https://github.com/shashanksingh/toy_graph_db/issues/40
 2. Why do you need toy graph db to solve this problem ?
 
 * Unkown Unkowns 
-we don't know, what we dont know
+we don't know, what we don't know.
+(update later with what was discovered)
+
+
+* how to generate input data
+`pip install forex-python`
+`from forex_python.converter import CurrencyRates`
+`c = CurrencyRates()`
+`currencies = c.get_rates('USD').keys()`
+`for currency in currencies:`
+   `c.get_rates(currency)`
+
