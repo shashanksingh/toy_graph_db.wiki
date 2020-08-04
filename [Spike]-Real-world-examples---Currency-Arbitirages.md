@@ -24,10 +24,10 @@ we don't know, what we don't know.
 
 * How to generate input data
 
-`pip install forex-python`
-`from forex_python.converter import CurrencyRates`
-`c = CurrencyRates()`
-`currencies = c.get_rates('USD').keys()`
-`for currency in currencies:`
-   `c.get_rates(currency)`
+`pip install forex-python
+from forex_python.converter import CurrencyRates
+c = CurrencyRates()
+currencies = c.get_rates('USD').keys()
+for currency in currencies:
+   c.get_rates(currency)`
 
