@@ -9,15 +9,18 @@ https://github.com/shashanksingh/toy_graph_db/issues/40
 
 # # Salient Points
 * Known Knowns
+
 1. Arbitrage is weighted graph problem
 2. Essentially find cycles where multiplication of weights should be greater than 1 else we make loss
 3. because of finite number of countries and currencies, it doesn't require  super massive  graphs
 
 * Known Unknowns
+
 1. apart from creating hypothetically, how to get actual data to find arbitrage and see if it works
 2. Why do you need toy graph db to solve this problem ?
 
 * Unkown Unkowns 
+
 we don't know, what we don't know.
 (update later with what was discovered)
 
