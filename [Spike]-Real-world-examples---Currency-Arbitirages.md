@@ -1,9 +1,11 @@
+# # Ticket
+https://github.com/shashanksingh/toy_graph_db/issues/40
 
 # Description
 https://en.wikipedia.org/wiki/Arbitrage
 https://medium.com/@anilpai/currency-arbitrage-using-bellman-ford-algorithm-8938dcea56ea
 
-# Salient Points
+# # Salient Points
 * Known Knowns
 1. Arbitrage is weighted graph problem
 2. Essentially find cycles where multiplication of weights should be greater than 1 else we make loss
