@@ -4,6 +4,8 @@ https://github.com/shashanksingh/toy_graph_db/issues/40
 # Description
 * https://en.wikipedia.org/wiki/Arbitrage
 * https://medium.com/@anilpai/currency-arbitrage-using-bellman-ford-algorithm-8938dcea56ea
+* https://reasonabledeviations.com/2019/03/02/currency-arbitrage-graphs/
+* http://courses.csail.mit.edu/6.046/spring04/handouts/ps7sol.pdf
 
 # # Salient Points
 * Known Knowns
