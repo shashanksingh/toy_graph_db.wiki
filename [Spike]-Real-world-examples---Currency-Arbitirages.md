@@ -1,0 +1,16 @@
+
+# Description
+https://en.wikipedia.org/wiki/Arbitrage
+https://medium.com/@anilpai/currency-arbitrage-using-bellman-ford-algorithm-8938dcea56ea
+
+# Salient Points
+* Known Knowns
+1. Arbitrage is weighted graph problem
+2. Essentially find cycles where multiplication of weights should be greater than 1 else we make loss
+3. because of finite number of countries and currencies, it doesn't require  super massive  graphs
+
+* Known Unknowns
+1. apart from creating hypothetically, how to get actual data to find arbitrage and see if it works
+
+* Unkown Unkowns 
+we don't know, what we dont know
