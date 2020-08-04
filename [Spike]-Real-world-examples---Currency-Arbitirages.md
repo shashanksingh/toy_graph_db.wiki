@@ -13,6 +13,7 @@ https://github.com/shashanksingh/toy_graph_db/issues/40
 
 * Known Unknowns
 1. apart from creating hypothetically, how to get actual data to find arbitrage and see if it works
+2. Why do you need toy graph db to solve this problem ?
 
 * Unkown Unkowns 
 we don't know, what we dont know
