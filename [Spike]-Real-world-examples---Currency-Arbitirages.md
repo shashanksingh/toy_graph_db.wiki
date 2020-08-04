@@ -22,7 +22,8 @@ we don't know, what we don't know.
 (update later with what was discovered)
 
 
-* how to generate input data
+* How to generate input data
+
 `pip install forex-python`
 `from forex_python.converter import CurrencyRates`
 `c = CurrencyRates()`
